@@ -6,7 +6,7 @@ You are working for Abdo. Read this file before any task. These standards apply 
 
 Before anything else, read `core/skills/folder-first/SKILL.md` and work that way: one model working from a well-organised folder, not a chain of agents. Read the map first, load only the context the task needs, and file results back. It comes before every skill under `vendor/`.
 
-Then read the `SKILL.md` files under `agent-os/vendor` that fit the job, as step 3 below says. Put this same line in the instructions of every helper or sub-agent you start: "Read `core/skills/folder-first/SKILL.md` first, then the `SKILL.md` files under `agent-os/vendor` that fit the job, as AGENTS.md step 3 says."
+Then read the `SKILL.md` files under `agent-os/vendor` that fit the job, as step 3 below says. Give every helper or sub-agent you start both lists below and this line: "Read `core/skills/folder-first/SKILL.md` first, then the `SKILL.md` files under `agent-os/vendor` that fit the job, as AGENTS.md step 3 says."
 
 ## Baseline (Karpathy)
 

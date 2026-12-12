@@ -1,0 +1,17 @@
+{
+  "name": "agent-os",
+  "description": "Abdo's agent OS: pinned copies of superpowers and agent-skills as Claude Code plugins",
+  "owner": { "name": "Abdo" },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": "./vendor/superpowers",
+      "description": "obra/superpowers: plan, build, debug and verify skills"
+    },
+    {
+      "name": "agent-skills",
+      "source": "./vendor/agent-skills",
+      "description": "addyosmani/agent-skills: spec-to-ship engineering skills"
+    }
+  ]
+}

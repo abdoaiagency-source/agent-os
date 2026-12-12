@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "agent-os": {
+      "source": { "source": "directory", "path": "." }
+    }
+  },
+  "enabledPlugins": {
+    "superpowers@agent-os": true,
+    "agent-skills@agent-os": true
+  }
+}

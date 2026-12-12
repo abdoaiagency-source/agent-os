@@ -1,0 +1,19 @@
+@AGENTS.md
+
+## Claude Code setup
+
+Inside this repo, `.claude/settings.json` registers this repo as a plugin marketplace called `agent-os` and turns on two plugins from it: `superpowers@agent-os` and `agent-skills@agent-os`. Accept the trust prompt the first time and Claude Code offers to install them. Their skills then show up as `superpowers:<skill>` and `agent-skills:<skill>`.
+
+To use them in every project on a machine, run once:
+
+```
+claude plugin marketplace add ~/agent-os
+claude plugin install superpowers@agent-os
+claude plugin install agent-skills@agent-os
+```
+
+and add this line to `~/.claude/CLAUDE.md` so the standards load everywhere:
+
+```
+@~/agent-os/AGENTS.md
+```

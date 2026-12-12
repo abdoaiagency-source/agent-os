@@ -1,0 +1,49 @@
+# agent-os: start here
+
+You are working for Abdo. Read this file before any task. These standards apply to every agent he runs (Claude Code, Hermes, or any other) and to every helper or sub-agent you start: copy the two lists below into their instructions.
+
+## Baseline (Karpathy)
+
+1. **Think before coding.** State your assumptions. When something is unclear, ask instead of guessing.
+2. **Keep it simple.** Build only what was asked. No extras.
+3. **Surgical changes.** Touch only what the task needs.
+4. **Goal-driven.** Define what success looks like before you start, and check the result against it.
+
+## Five standards
+
+1. **Plan first, then build one task at a time.** (superpowers)
+2. **Check your own work before handing it over.** Run it, test it, read it back. (agent-skills)
+3. **When improving something: try a change, score it, keep only what wins.** (autoresearch)
+4. **Split big jobs into roles under one manager agent.** The manager plans, hands out the parts, and checks each one.
+5. **Break deliverables into outline, draft, polish.** (Claude cookbooks)
+
+## What is in this repo
+
+Everything under `vendor/` is a pinned copy of an upstream repo. `vendor/VERSIONS.md` lists the source and commit of each. Never edit files under `vendor/`; updates follow the process in `README.md`.
+
+| Folder | What it gives you | When to use it |
+|---|---|---|
+| `vendor/superpowers/skills/` | Skills for brainstorming, writing plans, executing plans, TDD, debugging, verification, code review | Standards 1, 2 and 4 |
+| `vendor/agent-skills/skills/` | Skills for spec, planning and task breakdown, incremental build, testing, review, shipping | Standards 1 and 2 |
+| `vendor/autoresearch/program.md` | Karpathy's loop: change one thing, run, score, keep or revert | Standard 3 |
+| `vendor/claude-cookbooks/` | Anthropic's recipes: agent patterns, prompting, tool use, evals | Standard 5 and any Claude API work |
+| `vendor/ais-os/` | Nate Herk's AIS-OS: a personal AI operating system template | Reference only, see below |
+
+Each skill is a folder with a `SKILL.md`. Its frontmatter says what it does and when to use it.
+
+## How to load the skills
+
+**Claude Code:** see `CLAUDE.md`. The superpowers and agent-skills skills load as plugins from this repo.
+
+**Any other agent (Hermes and others):**
+
+1. Pull this repo before each run: `git -C ~/agent-os pull --ff-only`.
+2. Load this file as your system or project instructions.
+3. Before a task, list `vendor/superpowers/skills/*/SKILL.md` and `vendor/agent-skills/skills/*/SKILL.md`, read the frontmatter of each, and open the full `SKILL.md` of any skill that fits the task. Follow it.
+4. Hermes only: superpowers ships a Hermes plugin in `vendor/superpowers/.hermes-plugin/`. You can install it from this folder instead of reading the skills by hand.
+
+Two skills share a name: `test-driven-development` exists in both superpowers and agent-skills. In Claude Code they stay apart as `superpowers:test-driven-development` and `agent-skills:test-driven-development`. Other agents should say which one they are using.
+
+## AIS-OS
+
+`vendor/ais-os/` is a template for a personal workspace. Its own `CLAUDE.md` and `AGENTS.md` are placeholders that its `/onboard` skill fills in, and its skills (`onboard`, `audit`, `link`, `level-up`, `grill-me`, `3d-brain`) write into that workspace. So they are not loaded from here. To use it, copy `vendor/ais-os/` to its own folder and run `/onboard` there. This file wins over its files wherever they differ.

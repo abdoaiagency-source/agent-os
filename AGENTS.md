@@ -13,13 +13,15 @@ You are working for Abdo. Read this file before any task. These standards apply 
 
 1. **Plan first, then build one task at a time.** (superpowers)
 2. **Check your own work before handing it over.** Run it, test it, read it back. (agent-skills)
-3. **When improving something: try a change, score it, keep only what wins.** (autoresearch)
-4. **Split big jobs into roles under one manager agent.** The manager plans, hands out the parts, and checks each one.
-5. **Break deliverables into outline, draft, polish.** (Claude cookbooks)
+3. **When improving something: try a change, score it, keep only what wins.** (autoresearch) `program.md` is Karpathy's ML-training version. For any other work keep the same loop: change one thing, run the same test, score it, keep it or revert it.
+4. **Split big jobs into roles under one manager agent.** The manager plans, hands out the parts, and checks each one. (`vendor/claude-cookbooks/patterns/agents/orchestrator_workers.ipynb`)
+5. **Break deliverables into outline, draft, polish.** (Claude cookbooks: prompt chaining in `vendor/claude-cookbooks/patterns/agents/basic_workflows.ipynb`, review rounds in `evaluator_optimizer.ipynb`)
 
 ## What is in this repo
 
-Everything under `vendor/` is a pinned copy of an upstream repo. `vendor/VERSIONS.md` lists the source and commit of each. Never edit files under `vendor/`; updates follow the process in `README.md`.
+Everything under `vendor/` is a pinned copy of an upstream repo. `vendor/VERSIONS.md` lists the source and commit of each. Never edit files under `vendor/`; updates follow the process in `README.md`. Never save work into this repo: plans, notes and outputs go in the project you are working on.
+
+**This file wins.** Where an upstream skill or file says something different (for example, how eagerly to use skills), follow this file. Use a skill when it fits the task. When superpowers and agent-skills both cover something (planning, TDD), use the superpowers one; use agent-skills for what superpowers doesn't cover (spec, frontend, APIs, security, performance, shipping).
 
 | Folder | What it gives you | When to use it |
 |---|---|---|
@@ -37,13 +39,13 @@ Each skill is a folder with a `SKILL.md`. Its frontmatter says what it does and 
 
 **Any other agent (Hermes and others):**
 
-1. Pull this repo before each run: `git -C ~/agent-os pull --ff-only`.
+1. Pull this repo before each run: `git -C ~/agent-os pull --ff-only` (change `~/agent-os` if you cloned it somewhere else).
 2. Load this file as your system or project instructions.
 3. Before a task, list `vendor/superpowers/skills/*/SKILL.md` and `vendor/agent-skills/skills/*/SKILL.md`, read the frontmatter of each, and open the full `SKILL.md` of any skill that fits the task. Follow it.
-4. Hermes only: superpowers ships a Hermes plugin in `vendor/superpowers/.hermes-plugin/`. You can install it from this folder instead of reading the skills by hand.
+4. Hermes only: superpowers ships a Hermes plugin in `vendor/superpowers/.hermes-plugin/` (a hidden folder). You can install it from this folder instead of reading the skills by hand.
 
 Two skills share a name: `test-driven-development` exists in both superpowers and agent-skills. In Claude Code they stay apart as `superpowers:test-driven-development` and `agent-skills:test-driven-development`. Other agents should say which one they are using.
 
 ## AIS-OS
 
-`vendor/ais-os/` is a template for a personal workspace. Its own `CLAUDE.md` and `AGENTS.md` are placeholders that its `/onboard` skill fills in, and its skills (`onboard`, `audit`, `link`, `level-up`, `grill-me`, `3d-brain`) write into that workspace. So they are not loaded from here. To use it, copy `vendor/ais-os/` to its own folder and run `/onboard` there. This file wins over its files wherever they differ.
+`vendor/ais-os/` is a template for a personal workspace. Its own `CLAUDE.md` and `AGENTS.md` are placeholders that its `/onboard` skill fills in, and its skills (`onboard`, `audit`, `link`, `level-up`, `grill-me`, `3d-brain`) write into that workspace. So they are not loaded from here. To use it, copy `vendor/ais-os/` to its own folder and run `/onboard` there. 

@@ -1,8 +1,15 @@
 {
   "name": "agent-os",
-  "description": "Abdo's agent OS: pinned copies of superpowers and agent-skills as Claude Code plugins",
-  "owner": { "name": "Abdo" },
+  "description": "Abdo's agent OS: his own folder-first skill plus pinned copies of superpowers and agent-skills as Claude Code plugins",
+  "owner": {
+    "name": "Abdo"
+  },
   "plugins": [
+    {
+      "name": "agent-os",
+      "source": "./core",
+      "description": "Abdo's own skills, starting with folder-first (the main skill)"
+    },
     {
       "name": "superpowers",
       "source": "./vendor/superpowers",

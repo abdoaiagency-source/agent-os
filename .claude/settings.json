@@ -1,11 +1,15 @@
 {
   "extraKnownMarketplaces": {
     "agent-os": {
-      "source": { "source": "github", "repo": "abdoaiagency-source/agent-os" },
+      "source": {
+        "source": "github",
+        "repo": "abdoaiagency-source/agent-os"
+      },
       "autoUpdate": true
     }
   },
   "enabledPlugins": {
+    "agent-os@agent-os": true,
     "superpowers@agent-os": true,
     "agent-skills@agent-os": true
   }

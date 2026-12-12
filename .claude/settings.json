@@ -1,7 +1,8 @@
 {
   "extraKnownMarketplaces": {
     "agent-os": {
-      "source": { "source": "directory", "path": "." }
+      "source": { "source": "github", "repo": "abdoaiagency-source/agent-os" },
+      "autoUpdate": true
     }
   },
   "enabledPlugins": {

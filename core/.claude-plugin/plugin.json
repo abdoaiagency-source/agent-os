@@ -1,6 +1,6 @@
 {
   "name": "agent-os",
-  "description": "Abdo's own skills: folder-first is the main skill every agent reads first",
-  "version": "1.0.0",
+  "description": "Abdo's own skills: folder-first first, then work-loop, for any kind of work",
+  "version": "1.1.0",
   "author": { "name": "Abdo" }
 }

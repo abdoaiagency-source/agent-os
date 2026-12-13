@@ -8,7 +8,7 @@
     {
       "name": "agent-os",
       "source": "./core",
-      "description": "Abdo's own skills, starting with folder-first (the main skill)"
+      "description": "Abdo's own skills: folder-first (the main skill) and work-loop, for any kind of work"
     },
     {
       "name": "superpowers",
